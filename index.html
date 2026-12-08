@@ -27,7 +27,7 @@
       </div>
     </nav>
   </header>
-  <main class="wrap" id="main-content">
+  <main class="wrap" id="main-content" tabindex="-1">
     <section class="hero" id="about" aria-labelledby="name">
       <div class="hero-heading">
         <p class="eyebrow">Toronto, Ontario, Canada</p>
@@ -57,7 +57,8 @@
           <p class="byline"><strong>Mahdi Falaki</strong></p>
           <p class="venue">12th Annual Conference on Vision and Intelligent Systems, University of Waterloo. Accepted November 20, 2026. Poster 23, scheduled for December 9.</p>
           <p>Matched RGB and thermal outages to uninterrupted controls across four pretrained trackers and 80 LasHeR video IDs across separately selected primary, challenge and exploratory cohorts. Offline response-grid analysis asked whether adequate candidate boxes were available when the native prediction failed.</p>
-          <p>In 23,944 native-failed outage-frame observations, 85.3% lacked an adequate decoded candidate, compared with a 73.3% mean across 75 contributing videos. Of 85 initial recoveries, 37 later relapsed. Frames are dependent within videos, and failures also occurred in controls. Offline alternatives do not demonstrate online recovery.</p>
+          <p class="findings">Across 23,944 native-failed observations after sensor restoration in the outage runs, <strong>85.3%</strong> lacked an adequate decoded candidate. Giving each of the 75 contributing videos equal weight, the mean was 73.3%. <strong>37 of 85</strong> initial recoveries were followed by another confirmed failure within the evaluation window.</p>
+          <p class="note">Frames are dependent within videos, and failures also occurred in controls. Offline alternatives do not demonstrate online recovery.</p>
           <div class="paper-links">
             <a href="https://github.com/MahdiFalaki/when-sensors-return-cvis2026">Code &amp; protocol</a>
             <a href="https://cvis-conference.com/assets/CVIS_2026_Program.pdf">Conference program <span class="file-type">PDF</span></a>
@@ -65,14 +66,14 @@
         </div>
         <div class="paper-figures">
           <figure>
-            <a href="assets/cvis-protocol.png" aria-label="View full-size CVIS experimental protocol figure"><img src="assets/cvis-protocol.png" width="1988" height="660" alt="Matched uninterrupted, RGB blackout and thermal blackout runs, with candidate diagnostics after restoration."></a>
-            <figcaption>Matched outage protocol. Figure 1, © 2026 Mahdi Falaki.</figcaption>
+            <a href="assets/cvis-recovery.png" aria-label="View full-size CVIS recovery figure"><img src="assets/cvis-recovery.png" width="875" height="910" loading="lazy" alt="Paired recovery timelines showing later localization failure in both tracked runs."></a>
+            <figcaption>Matched recovery example. Figure 2(c), © 2026 Mahdi Falaki. <a class="enlarge" href="assets/cvis-recovery.png">Enlarge timeline</a></figcaption>
           </figure>
           <details class="figure-details">
-            <summary>View an example recovery trajectory</summary>
+            <summary>View the matched outage protocol</summary>
             <figure>
-              <a href="assets/cvis-recovery.png" aria-label="View full-size CVIS recovery figure"><img src="assets/cvis-recovery.png" width="875" height="910" loading="lazy" alt="Paired recovery timelines showing later localization failure in both tracked runs."></a>
-              <figcaption>Matched recovery example. Figure 2(c), © 2026 Mahdi Falaki.</figcaption>
+              <a href="assets/cvis-protocol.png" aria-label="View full-size CVIS experimental protocol figure"><img src="assets/cvis-protocol.png" width="1988" height="660" alt="Matched uninterrupted, RGB blackout and thermal blackout runs, with candidate diagnostics after restoration."></a>
+              <figcaption>Matched outage protocol. Figure 1, © 2026 Mahdi Falaki. <a class="enlarge" href="assets/cvis-protocol.png">Enlarge protocol</a></figcaption>
             </figure>
           </details>
         </div>
@@ -96,7 +97,7 @@
         <div class="paper-figures">
           <figure>
             <a href="https://github.com/MahdiFalaki/Lightweight-RGB-T-object-tracker-using-Mobile-Vision-Transfomers/blob/d9dccb0878f10b116627dd7b5ae9a4e508ac6a99/Pipeline.png" aria-label="View the original ICASSP tracker architecture figure"><img src="assets/icassp-pipeline.png" width="1200" height="358" loading="lazy" alt="RGB and thermal template and search features pass through MobileViT blocks and cross-modal fusion to a bounding-box head."></a>
-            <figcaption>Tracker architecture from the authors’ implementation repository.</figcaption>
+            <figcaption>Tracker architecture from the authors’ implementation repository. <a class="enlarge" href="https://github.com/MahdiFalaki/Lightweight-RGB-T-object-tracker-using-Mobile-Vision-Transfomers/blob/d9dccb0878f10b116627dd7b5ae9a4e508ac6a99/Pipeline.png">Enlarge architecture</a></figcaption>
           </figure>
         </div>
       </article>
